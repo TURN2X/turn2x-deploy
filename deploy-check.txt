@@ -1,2 +1,0 @@
-turn2x deploy check 2026-12-18T10:11Z
-TURN2X/turn2x-source -> TURN2X/turn2x-deploy -> GitHub Pages
